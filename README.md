@@ -18,6 +18,7 @@ These are personal projects: they run locally, with synthetic or fictional data.
 
 [LinkedIn](https://www.linkedin.com/in/david-l-563160370/) · [Portfolio](https://dvprtfl.vercel.app/)
 
+Latest work (November 2026): reconcile, standing, secrio, nudge.
 Currently: open to senior backend roles, starting 2027 (as of December 2026).
 
 <!-- Owner: migrain-ts. Review on: new role, project shipped, end of job search. Last reviewed: 2026-12-02 -->
