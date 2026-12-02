@@ -2,7 +2,7 @@
 
 **Senior software engineer: I build backend systems that stay correct under load, and I prove it with reproducible measurements.**
 
-7 years of experience. TypeScript, Go, PostgreSQL, Node.js, React.
+6+ years of experience. TypeScript, Go, PostgreSQL, Node.js, React.
 
 ## Selected work
 
@@ -16,7 +16,7 @@ These are personal projects: they run locally, with synthetic or fictional data.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/david-l-563160370/) · [Portfolio](https://dvprtfl.vercel.app/)
+[Email](mailto:lecoindavidpro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/david-l-563160370/) · [Portfolio](https://dvprtfl.vercel.app/)
 
 Latest work (November 2026): reconcile, standing, secrio, nudge.
 Currently: open to senior backend roles, starting 2027 (as of December 2026).
